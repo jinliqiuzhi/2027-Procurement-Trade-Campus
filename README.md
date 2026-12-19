@@ -1,8 +1,8 @@
 # 2027 采购贸易校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的采购贸易方向的校招岗位（含采购与进出口贸易岗位），共 109 个，每天自动更新。
+最近 30 天企业官网新发布的采购贸易方向的校招岗位（含采购与进出口贸易岗位），共 101 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_procurement-trade_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,13 +50,16 @@
 
 ## 目录
 
-- [采购](#采购)（95）
-- [进出口贸易](#进出口贸易)（14）
+- [采购](#采购)（89）
+- [进出口贸易](#进出口贸易)（12）
 
 ## 采购
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 软通动力 | 【27届】采购专员 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216292.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
+| 天津港集装箱码头 | 综合采购专员 | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215143.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
+| 天津港集装箱码头 | 综合采购专员 | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215119.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 中邮通建设咨询 | 招标代理工程师（全国） | — | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213570.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 工业富联 | 机械加工(机构段) | 深圳 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212658.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 中电国瑞供应链管理 | 采购与调运助理 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211471.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
@@ -143,15 +146,6 @@
 | 北京中天鹏宇科技发展 | 计划采购岗 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160691.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 中航通飞华南飞机工业 | 供应商管理岗 | 珠海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160861.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 中航通飞华南飞机工业 | 采购岗 | 珠海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160859.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 豪迈集团 | 招采助理 | 南通 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158029.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 豪迈科技 | 招采助理 | 南通 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158016.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 中色正锐铜业 | 采购部科员 | 聊城 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1156791.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 中国电气装备集团 | 采购管理 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156869.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 中国电气装备集团 | 采购管理 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156831.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 中国电气装备集团 | 采购管理 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156544.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 中国电气装备集团 | 采购管理 | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1155550.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 上汽乘用车 | 运营管理方向-采购管理 | 上海 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157911.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 东方航空食品投资 | 【27年度秋招】集中采购部专员（上海航食） | 上海 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1167954.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 
 ## 进出口贸易
 
@@ -169,8 +163,6 @@
 | 杭州锦江集团 | 未来星计划管培生（贸易方向） | — | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1173039.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%B8%E6%98%93) |
 | 王老吉饮料集团 | 【27校招】管培生-国际化 | 广州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169808.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%B8%E6%98%93) |
 | 鑫荣懋 | 进出口商务 | 深圳、广州、上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%B8%E6%98%93) |
-| 福建植护网络科技 | 海外跟单岗 | 福州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156291.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%B8%E6%98%93) |
-| 山东中金岭南铜业 | 国际贸易(J10054) | 东营 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156701.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%B8%E6%98%93) |
 
 ## 说明
 
