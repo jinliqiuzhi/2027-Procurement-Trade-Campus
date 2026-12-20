@@ -1,8 +1,8 @@
 # 2027 采购贸易校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的采购贸易方向的校招岗位（含采购与进出口贸易岗位），共 101 个，每天自动更新。
+最近 30 天企业官网新发布的采购贸易方向的校招岗位（含采购与进出口贸易岗位），共 103 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_procurement-trade_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,18 +50,23 @@
 
 ## 目录
 
-- [采购](#采购)（89）
+- [采购](#采购)（91）
 - [进出口贸易](#进出口贸易)（12）
 
 ## 采购
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 豪迈集团 | 外协经理 | 威海 | 2026-12-19 | — | [投递](https://jinliqiuzhi.com/jobs/1217036.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
+| 豪迈科技 | 外协经理 | 威海 | 2026-12-19 | — | [投递](https://jinliqiuzhi.com/jobs/1217032.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
+| 豪迈集团 | 招采工程师 | 南通 | 2026-12-19 | — | [投递](https://jinliqiuzhi.com/jobs/1217037.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
+| 豪迈科技 | 招采工程师 | 南通 | 2026-12-19 | — | [投递](https://jinliqiuzhi.com/jobs/1217033.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 软通动力 | 【27届】采购专员 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216292.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 天津港集装箱码头 | 综合采购专员 | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215143.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 天津港集装箱码头 | 综合采购专员 | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215119.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 中邮通建设咨询 | 招标代理工程师（全国） | — | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213570.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 工业富联 | 机械加工(机构段) | 深圳 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212658.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
+| 通用技术集团国际控股 | 采购助理岗位(J20914) | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1216988.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 中电国瑞供应链管理 | 采购与调运助理 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211471.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 中电国瑞供应链管理 | 采购与调运助理 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211428.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 中电国瑞供应链管理 | 采购与调运助理 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211377.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
@@ -119,6 +124,7 @@
 | 阿里巴巴 | 盒马星管培生（供应商管理方向） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1187192.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 阿里巴巴 | 盒马星管培生（商品采购方向） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1187196.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 北汽集团 | 汽车绿色供应链工程师(J14533) | 北京 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183485.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
+| 北汽集团 | 汽车绿色供应链工程师(J14533) | 北京 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1217013.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 中国重汽集团柳州运力专用汽车 | 物资采购岗（柳州运力） | 柳州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1177414.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 牧原食品 | 采购工程师 | 郑州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1180708.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 极兔速递 | 【集团】采购管培生（小语种） | 上海 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175726.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
@@ -142,10 +148,6 @@
 | 江药集团 | 采购专员 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162708.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 江西鼎乐科技 | 采购员/采购专员 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162651.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 | 江西九州通药业 | 采购储备 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162626.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 绿源集团控股 | 开发采购经理(J11382) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161677.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 北京中天鹏宇科技发展 | 计划采购岗 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160691.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 中航通飞华南飞机工业 | 供应商管理岗 | 珠海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160861.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
-| 中航通飞华南飞机工业 | 采购岗 | 珠海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160859.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD) |
 
 ## 进出口贸易
 
