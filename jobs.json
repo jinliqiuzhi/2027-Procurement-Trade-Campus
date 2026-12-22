@@ -1,7 +1,409 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218007,
+      "title": "采购工程师(J10621)",
+      "company": "澳柯玛",
+      "brand": "澳柯玛",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://aucma.zhiye.com/campus/detail?jobAdId=37b5b2b7-bbb2-4382-b760-fe506d698ef5",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "采购/贸易",
+      "subcategory": "采购",
+      "category_l3": "采购专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "材料类",
+        "材料科学与工程",
+        "能源动力类",
+        "电气类",
+        "电子信息类",
+        "自动化类",
+        "计算机类",
+        "交通运输",
+        "管理科学与工程类",
+        "工商管理类",
+        "工商管理",
+        "物流管理与工程类",
+        "工业工程类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：大学本科专业（专业类）：工业工程类、能源动力类、电气类、机械类、自动化类、计算机类、电子信息类、材料类、物流管理与工程类、工商管理类\n硕士研究生专业（一级学科和专业学位类别）：管理科学与工程、材料科学与工程、交通运输工程、工商管理、交通运输、材料与化工",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "采购管理",
+        "供应链与库存控制基础理论",
+        "物料计划与供应商管理流程",
+        "ERP/SRM系统",
+        "采购合同",
+        "成本核算基本方法",
+        "大学英语CET-4及以上",
+        "EXCEL、WORD、PPT等常用办公软件"
+      ],
+      "posted_at": "2026-12-21T09:25:09",
+      "first_seen_at": "2026-12-21T19:45:21.557017",
+      "last_seen_at": "2026-12-21T19:52:33.363726"
+    },
+    {
+      "id": 1217607,
+      "title": "物资物流部-物资采购",
+      "company": "中色矿用助剂化工（铁岭）有限公司",
+      "brand": "中色矿用助剂化工",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44JPUu3LFGJ22gHJI61TmUBc.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232412278324988051",
+      "status": "open",
+      "cities": [
+        "铁岭"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "铁岭"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "采购/贸易",
+      "subcategory": "采购",
+      "category_l3": "采购专员/助理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "谈判能力",
+        "成本分析能力",
+        "市场洞察力"
+      ],
+      "posted_at": "2026-12-21T08:00:00",
+      "first_seen_at": "2026-12-21T19:19:40.928312",
+      "last_seen_at": "2026-12-21T20:20:06.172888"
+    },
+    {
+      "id": 1217502,
+      "title": "物资物流部-物资采购",
+      "company": "中色矿用助剂化工（铁岭）有限公司",
+      "brand": "中色矿用助剂化工",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44JPUu3LFGJ22gHJI61TmUBc.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232412278324988051",
+      "status": "open",
+      "cities": [
+        "铁岭"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "铁岭"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "采购/贸易",
+      "subcategory": "采购",
+      "category_l3": "采购专员/助理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "谈判能力",
+        "成本分析能力",
+        "市场洞察力"
+      ],
+      "posted_at": "2026-12-21T08:00:00",
+      "first_seen_at": "2026-12-21T19:15:04.915031",
+      "last_seen_at": "2026-12-21T20:27:07.003652"
+    },
+    {
+      "id": 1217746,
+      "title": "原料采购员",
+      "company": "云南锡业新材料有限公司",
+      "brand": "云南锡业新材料",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232412072854423699",
+      "status": "open",
+      "cities": [
+        "郴州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "郴州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "采购/贸易",
+      "subcategory": "采购",
+      "category_l3": "采购专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "经济学类",
+        "统计学类",
+        "会计学",
+        "财务管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上，供应链管理、统计学类、经济学类、会计、财务管理相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "商务谈判",
+        "比价议价",
+        "供应商开发维护能力",
+        "采购合同与对账结算流程"
+      ],
+      "posted_at": "2026-12-21T07:32:20",
+      "first_seen_at": "2026-12-21T19:23:23.558929",
+      "last_seen_at": "2026-12-21T19:24:18.339275"
+    },
+    {
+      "id": 1217569,
+      "title": "【校招】间接采购工程师",
+      "company": "禾赛",
+      "brand": "禾赛",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4F1IKu1E5xZG14PncM1LBwjQ.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://kwh0jtf778.jobs.feishu.cn/229043/position/7721677703095044379/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "采购/贸易",
+      "subcategory": "采购",
+      "category_l3": "采购专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "物流管理与工程类",
+        "采购管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "应届本科及以上毕业生",
+      "major_requirement": "采购、物流、供应链管理、工程、经济管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "采购、成本分析或合同管理相关基础知识",
+        "Office办公软件",
+        "Excel进行数据整理和基础分析",
+        "英语读写能力"
+      ],
+      "posted_at": "2026-12-21T00:55:15.127000",
+      "first_seen_at": "2026-12-21T19:18:14.746054",
+      "last_seen_at": "2026-12-21T19:19:32.119035"
+    },
+    {
+      "id": 1217432,
+      "title": "储备干部/管培生（2027年应届毕业生）（岗位：招标代理岗）",
+      "company": "公诚管理咨询有限公司华北分公司",
+      "brand": "公诚管理咨询有限公司华北分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DaYUz2dALBE1oSLg932hlua.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232410591912790156",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "采购/贸易",
+      "subcategory": "采购",
+      "category_l3": "招标专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "储备干部/管培生（2027年应届毕业生）（岗位：招标代理岗）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 8000,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:11:21.274400",
+      "last_seen_at": "2026-12-21T19:12:11.356863"
+    },
+    {
+      "id": 1217339,
+      "title": "储备干部/管培生（2027年应届毕业生）（岗位：招标代理岗）",
+      "company": "公诚管理咨询有限公司华北分公司",
+      "brand": "公诚管理咨询有限公司华北分公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DaYUz2dALBE1oSLg932hlua.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232410591912790156",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "采购/贸易",
+      "subcategory": "采购",
+      "category_l3": "招标专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "储备干部/管培生（2027年应届毕业生）（岗位：招标代理岗）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 8000,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:06:59.710227",
+      "last_seen_at": "2026-12-21T20:31:21.677573"
+    },
     {
       "id": 1217036,
       "title": "外协经理",
@@ -55,7 +457,7 @@
       "skills": [],
       "posted_at": "2026-12-19T03:31:56",
       "first_seen_at": "2026-12-19T21:29:21.911381",
-      "last_seen_at": "2026-12-20T21:35:18.076493"
+      "last_seen_at": "2026-12-21T21:41:21.441908"
     },
     {
       "id": 1217032,
@@ -110,7 +512,7 @@
       "skills": [],
       "posted_at": "2026-12-19T03:31:56",
       "first_seen_at": "2026-12-19T21:20:25.678548",
-      "last_seen_at": "2026-12-20T21:24:27.902991"
+      "last_seen_at": "2026-12-21T21:28:28.895500"
     },
     {
       "id": 1217037,
@@ -165,7 +567,7 @@
       "skills": [],
       "posted_at": "2026-12-19T03:27:53",
       "first_seen_at": "2026-12-19T21:29:21.911381",
-      "last_seen_at": "2026-12-20T21:35:18.076493"
+      "last_seen_at": "2026-12-21T21:41:21.441908"
     },
     {
       "id": 1217033,
@@ -220,7 +622,7 @@
       "skills": [],
       "posted_at": "2026-12-19T03:27:53",
       "first_seen_at": "2026-12-19T21:20:25.678548",
-      "last_seen_at": "2026-12-20T21:24:27.902991"
+      "last_seen_at": "2026-12-21T21:28:28.895500"
     },
     {
       "id": 1216292,
@@ -284,7 +686,7 @@
       ],
       "posted_at": "2026-12-18T03:26:29",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-20T21:06:23.451716"
+      "last_seen_at": "2026-12-21T20:50:43.643004"
     },
     {
       "id": 1215143,
@@ -338,7 +740,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:06:40.458132",
-      "last_seen_at": "2026-12-20T19:07:17.928461"
+      "last_seen_at": "2026-12-21T19:06:56.378098"
     },
     {
       "id": 1215119,
@@ -392,7 +794,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1213570,
@@ -440,7 +842,7 @@
       ],
       "posted_at": "2026-12-17T03:09:28",
       "first_seen_at": "2026-12-17T19:19:22.992252",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1213172,
@@ -494,7 +896,7 @@
       ],
       "posted_at": "2026-12-17T00:37:55",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-20T19:07:28.392779"
+      "last_seen_at": "2026-12-21T19:06:27.095278"
     },
     {
       "id": 1212658,
@@ -557,65 +959,7 @@
       ],
       "posted_at": "2026-12-16T07:14:34",
       "first_seen_at": "2026-12-16T21:00:57.645241",
-      "last_seen_at": "2026-12-20T21:07:53.460544"
-    },
-    {
-      "id": 1216988,
-      "title": "采购助理岗位(J20914)",
-      "company": "通用技术集团国际控股有限公司",
-      "brand": "通用技术集团国际控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1t02qHSF8h3wsUze3BZoSU.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231679238707610907",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "采购/贸易",
-      "subcategory": "采购",
-      "category_l3": "招标专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "金融学类",
-        "经济与贸易类",
-        "法学类",
-        "计算机类",
-        "工商管理类"
-      ],
-      "graduation_requirement": "2027届海内外应届毕业生，其中国内院校原则上须于2027年6月30日前毕业并取得毕业证和学位证，境外院校原则上须于2027年8月30日前毕业并完成教育部留学服务中心学历认证；",
-      "major_requirement": "本科及以上学历，专业方向包括经济与贸易类、金融类、法学类、工商管理类、计算机类、建设工程管理类专业；",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "外语能力",
-        "大学英语四级及以上"
-      ],
-      "posted_at": "2026-12-16T06:46:10",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T21:13:47.825860"
     },
     {
       "id": 1211471,
@@ -665,7 +1009,7 @@
       "skills": [],
       "posted_at": "2026-12-16T02:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1211428,
@@ -715,7 +1059,7 @@
       "skills": [],
       "posted_at": "2026-12-16T02:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1211377,
@@ -765,14 +1109,14 @@
       "skills": [],
       "posted_at": "2026-12-16T02:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1212895,
       "title": "采购管理员",
       "company": "贵州高峰石油机械股份有限公司",
       "brand": "贵州高峰石油机械",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/284cMY3AGVyLxMfiW1kazXl.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3oefGG2Ry35z4zsqeL1G4wPT.png",
       "company_tags": [
         "soe"
       ],
@@ -821,7 +1165,7 @@
       ],
       "posted_at": "2026-12-16T01:23:24",
       "first_seen_at": "2026-12-16T22:00:24.810350",
-      "last_seen_at": "2026-12-20T22:04:35.708759"
+      "last_seen_at": "2026-12-21T22:06:22.355599"
     },
     {
       "id": 1212313,
@@ -875,7 +1219,7 @@
       ],
       "posted_at": "2026-12-16T00:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1211499,
@@ -939,7 +1283,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:25:20.850785",
-      "last_seen_at": "2026-12-20T19:25:13.511021"
+      "last_seen_at": "2026-12-21T19:25:24.234441"
     },
     {
       "id": 1211380,
@@ -996,7 +1340,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1211205,
@@ -1059,7 +1403,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:07:59.660589",
-      "last_seen_at": "2026-12-20T19:08:11.999648"
+      "last_seen_at": "2026-12-21T19:08:22.878771"
     },
     {
       "id": 1211192,
@@ -1113,7 +1457,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:07:08.486417",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1210303,
@@ -1163,14 +1507,67 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
+    },
+    {
+      "id": 1209278,
+      "title": "校招-宜宾普什联动科技有限公司-采购管理A000II",
+      "company": "宜宾人才发展集团有限公司",
+      "brand": "宜宾人才发展集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231553822693131536",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "采购/贸易",
+      "subcategory": "采购",
+      "category_l3": "采购专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "供应链管理",
+        "采购过程管控",
+        "内部物资采购流程"
+      ],
+      "posted_at": "2026-12-15T10:00:00",
+      "first_seen_at": "2026-12-15T19:24:46.141030",
+      "last_seen_at": "2026-12-21T19:23:11.992759"
     },
     {
       "id": 1207380,
       "title": "进出口贸易产品分析员-应届生方向",
       "company": "SGS中国",
       "brand": "SGS中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/004ca49d-5261-4aeb-80eb-69cad1afb199",
       "status": "open",
@@ -1218,7 +1615,7 @@
       ],
       "posted_at": "2026-12-14T08:10:03",
       "first_seen_at": "2026-12-14T20:28:25.019809",
-      "last_seen_at": "2026-12-20T22:16:43.867815"
+      "last_seen_at": "2026-12-21T20:35:37.179764"
     },
     {
       "id": 1206819,
@@ -1270,7 +1667,7 @@
       ],
       "posted_at": "2026-12-14T08:01:05",
       "first_seen_at": "2026-12-14T19:24:09.464210",
-      "last_seen_at": "2026-12-20T19:25:15.606776"
+      "last_seen_at": "2026-12-21T19:25:26.327494"
     },
     {
       "id": 1206682,
@@ -1321,7 +1718,7 @@
       ],
       "posted_at": "2026-12-14T08:01:05",
       "first_seen_at": "2026-12-14T19:21:49.279348",
-      "last_seen_at": "2026-12-20T19:21:33.004519"
+      "last_seen_at": "2026-12-21T19:22:13.979718"
     },
     {
       "id": 1209000,
@@ -1382,7 +1779,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1207926,
@@ -1438,7 +1835,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1206326,
@@ -1494,7 +1891,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:07:45.386490",
-      "last_seen_at": "2026-12-20T19:07:48.793201"
+      "last_seen_at": "2026-12-21T19:07:52.170362"
     },
     {
       "id": 1205300,
@@ -1564,7 +1961,7 @@
       ],
       "posted_at": "2026-12-11T02:04:50",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1205301,
@@ -1631,14 +2028,14 @@
       ],
       "posted_at": "2026-12-11T02:03:07",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1203972,
       "title": "数据供应商开发与商务运营 - AI数据与安全",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -1688,7 +2085,7 @@
       ],
       "posted_at": "2026-12-10T21:22:39.633000",
       "first_seen_at": "2026-12-11T19:04:10.688174",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1204292,
@@ -1740,7 +2137,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:32:15.486930",
-      "last_seen_at": "2026-12-20T19:25:15.606776"
+      "last_seen_at": "2026-12-21T19:25:26.327494"
     },
     {
       "id": 1204225,
@@ -1793,7 +2190,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:28:50.303060",
-      "last_seen_at": "2026-12-20T19:21:33.004519"
+      "last_seen_at": "2026-12-21T19:22:13.979718"
     },
     {
       "id": 1203591,
@@ -1848,7 +2245,7 @@
       ],
       "posted_at": "2026-12-10T06:17:31",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1203590,
@@ -1905,7 +2302,7 @@
       ],
       "posted_at": "2026-12-10T06:17:31",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1203550,
@@ -1965,7 +2362,7 @@
       ],
       "posted_at": "2026-12-10T05:44:08",
       "first_seen_at": "2026-12-11T11:27:59.424744",
-      "last_seen_at": "2026-12-20T19:22:56.390451"
+      "last_seen_at": "2026-12-21T19:23:21.500396"
     },
     {
       "id": 1202129,
@@ -2018,7 +2415,7 @@
       "skills": [],
       "posted_at": "2026-12-09T18:45:46.393000",
       "first_seen_at": "2026-12-10T19:53:26.382145",
-      "last_seen_at": "2026-12-20T19:35:46.489896"
+      "last_seen_at": "2026-12-21T19:37:50.879055"
     },
     {
       "id": 1202128,
@@ -2070,7 +2467,7 @@
       "skills": [],
       "posted_at": "2026-12-09T18:45:46.393000",
       "first_seen_at": "2026-12-10T19:53:14.180963",
-      "last_seen_at": "2026-12-20T19:35:30.422909"
+      "last_seen_at": "2026-12-21T19:37:34.773401"
     },
     {
       "id": 1201775,
@@ -2131,7 +2528,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:14:16.188951",
-      "last_seen_at": "2026-12-20T19:11:23.342156"
+      "last_seen_at": "2026-12-21T19:11:30.698331"
     },
     {
       "id": 1201706,
@@ -2190,7 +2587,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:11:29.546462",
-      "last_seen_at": "2026-12-20T19:09:41.512419"
+      "last_seen_at": "2026-12-21T19:09:52.175435"
     },
     {
       "id": 1201704,
@@ -2254,7 +2651,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:11:23.104169",
-      "last_seen_at": "2026-12-20T19:09:34.308793"
+      "last_seen_at": "2026-12-21T19:09:43.814483"
     },
     {
       "id": 1201702,
@@ -2315,7 +2712,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:11:15.895307",
-      "last_seen_at": "2026-12-20T19:09:25.988132"
+      "last_seen_at": "2026-12-21T19:09:34.143326"
     },
     {
       "id": 1201699,
@@ -2376,7 +2773,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:10:56.628755",
-      "last_seen_at": "2026-12-20T19:09:04.105052"
+      "last_seen_at": "2026-12-21T19:09:11.693536"
     },
     {
       "id": 1201180,
@@ -2428,7 +2825,7 @@
       "skills": [],
       "posted_at": "2026-12-09T09:26:26",
       "first_seen_at": "2026-12-09T21:33:58.185823",
-      "last_seen_at": "2026-12-20T20:50:23.793301"
+      "last_seen_at": "2026-12-21T20:52:22.211095"
     },
     {
       "id": 1201472,
@@ -2535,14 +2932,14 @@
       ],
       "posted_at": "2026-12-08T13:44:09",
       "first_seen_at": "2026-12-08T21:13:50.184700",
-      "last_seen_at": "2026-12-20T19:49:16.457620"
+      "last_seen_at": "2026-12-21T20:52:49.375637"
     },
     {
       "id": 1197301,
       "title": "SHEGLAM 供应链管培岗（采购方向 · 战略与体系规划）",
       "company": "SHEIN",
       "brand": "希音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GaMzx1fMb1z3xXUOa3fFvEL.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2592,7 +2989,7 @@
       ],
       "posted_at": "2026-12-08T13:44:09",
       "first_seen_at": "2026-12-08T19:43:47.879237",
-      "last_seen_at": "2026-12-20T21:18:29.992115"
+      "last_seen_at": "2026-12-21T20:05:08.780502"
     },
     {
       "id": 1196491,
@@ -2650,7 +3047,7 @@
       ],
       "posted_at": "2026-12-08T05:55:26",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-20T19:08:08.658604"
+      "last_seen_at": "2026-12-21T19:06:53.378414"
     },
     {
       "id": 1196492,
@@ -2707,7 +3104,7 @@
       ],
       "posted_at": "2026-12-08T05:54:54",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-20T19:08:08.658604"
+      "last_seen_at": "2026-12-21T19:06:53.378414"
     },
     {
       "id": 1196493,
@@ -2760,7 +3157,7 @@
       ],
       "posted_at": "2026-12-08T05:54:37",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-20T19:08:08.658604"
+      "last_seen_at": "2026-12-21T19:06:53.378414"
     },
     {
       "id": 1196905,
@@ -2818,14 +3215,14 @@
       ],
       "posted_at": "2026-12-08T03:30:34",
       "first_seen_at": "2026-12-08T19:26:59.373945",
-      "last_seen_at": "2026-12-20T21:00:51.418751"
+      "last_seen_at": "2026-12-21T21:06:52.159702"
     },
     {
       "id": 1197804,
       "title": "市场业务项目经理（天津）",
       "company": "长春一汽国际招标有限公司",
       "brand": "长春一汽国际招标",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [
         "soe"
       ],
@@ -2880,7 +3277,7 @@
       ],
       "posted_at": "2026-12-08T02:13:17",
       "first_seen_at": "2026-12-08T20:10:03.676484",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1196437,
@@ -2931,7 +3328,7 @@
       ],
       "posted_at": "2026-12-08T01:11:11.534000",
       "first_seen_at": "2026-12-08T19:05:50.309027",
-      "last_seen_at": "2026-12-20T19:10:33.269893"
+      "last_seen_at": "2026-12-21T19:12:39.804253"
     },
     {
       "id": 1197092,
@@ -2983,7 +3380,7 @@
       ],
       "posted_at": "2026-12-07T22:58:58.785000",
       "first_seen_at": "2026-12-08T19:32:39.896156",
-      "last_seen_at": "2026-12-20T19:21:34.449223"
+      "last_seen_at": "2026-12-21T19:24:13.777053"
     },
     {
       "id": 1196512,
@@ -3046,14 +3443,14 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:27.850635",
-      "last_seen_at": "2026-12-20T19:08:13.057928"
+      "last_seen_at": "2026-12-21T19:06:57.616740"
     },
     {
       "id": 1196481,
       "title": "采购工程师(000975)",
       "company": "中国成达工程有限公司",
       "brand": "中国成达工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3sNM8GxwwTw3tvZ3R2IjGR0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42eaPK2SD3O23mMzsO1gQ4Zd.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230484124496823226",
       "status": "open",
@@ -3099,7 +3496,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:15.529836",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1195840,
@@ -3155,7 +3552,7 @@
       ],
       "posted_at": "2026-12-07T08:28:37",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1195895,
@@ -3210,7 +3607,7 @@
       ],
       "posted_at": "2026-12-07T08:18:49",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1194727,
@@ -3270,7 +3667,7 @@
       ],
       "posted_at": "2026-12-07T04:11:54",
       "first_seen_at": "2026-12-07T19:29:14.520756",
-      "last_seen_at": "2026-12-20T23:42:59.496446"
+      "last_seen_at": "2026-12-21T21:04:36.100709"
     },
     {
       "id": 1191819,
@@ -3327,7 +3724,7 @@
       ],
       "posted_at": "2026-12-04T01:00:00",
       "first_seen_at": "2026-12-04T19:08:29.264063",
-      "last_seen_at": "2026-12-20T19:07:27.125950"
+      "last_seen_at": "2026-12-21T19:07:08.179777"
     },
     {
       "id": 1194497,
@@ -3387,7 +3784,7 @@
       ],
       "posted_at": "2026-12-03T18:58:53.318000",
       "first_seen_at": "2026-12-07T19:17:05.787973",
-      "last_seen_at": "2026-12-20T19:11:28.934808"
+      "last_seen_at": "2026-12-21T19:13:38.781796"
     },
     {
       "id": 1192727,
@@ -3440,7 +3837,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1191894,
@@ -3489,7 +3886,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:13:55.197634",
-      "last_seen_at": "2026-12-20T19:11:05.352116"
+      "last_seen_at": "2026-12-21T19:11:12.986056"
     },
     {
       "id": 1190430,
@@ -3549,7 +3946,7 @@
       ],
       "posted_at": "2026-12-03T05:33:42",
       "first_seen_at": "2026-12-03T18:49:55.347441",
-      "last_seen_at": "2026-12-20T21:56:27.230511"
+      "last_seen_at": "2026-12-21T21:56:45.247245"
     },
     {
       "id": 1191179,
@@ -3606,7 +4003,7 @@
       ],
       "posted_at": "2026-12-03T01:07:34",
       "first_seen_at": "2026-12-03T19:25:45.278623",
-      "last_seen_at": "2026-12-20T23:26:23.569612"
+      "last_seen_at": "2026-12-21T20:56:28.854991"
     },
     {
       "id": 1188915,
@@ -3657,7 +4054,7 @@
       ],
       "posted_at": "2026-12-02T10:37:16",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188543,
@@ -3709,7 +4106,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1184508,
@@ -3768,7 +4165,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:10:18.329839",
-      "last_seen_at": "2026-12-20T19:07:28.030616"
+      "last_seen_at": "2026-12-21T19:07:09.040104"
     },
     {
       "id": 1189796,
@@ -3830,7 +4227,7 @@
       ],
       "posted_at": "2026-12-01T08:19:29",
       "first_seen_at": "2026-12-03T18:22:46.060184",
-      "last_seen_at": "2026-12-20T21:38:36.652429"
+      "last_seen_at": "2026-12-21T21:45:08.962792"
     },
     {
       "id": 1186771,
@@ -3882,7 +4279,7 @@
       ],
       "posted_at": "2026-12-01T07:29:47",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1190229,
@@ -3942,7 +4339,7 @@
       ],
       "posted_at": "2026-12-01T07:22:38",
       "first_seen_at": "2026-12-03T18:43:39.251963",
-      "last_seen_at": "2026-12-20T21:48:24.429046"
+      "last_seen_at": "2026-12-21T21:53:07.079290"
     },
     {
       "id": 1190726,
@@ -4001,14 +4398,14 @@
       ],
       "posted_at": "2026-12-01T03:38:30",
       "first_seen_at": "2026-12-03T18:57:57.955407",
-      "last_seen_at": "2026-12-20T19:49:16.457620"
+      "last_seen_at": "2026-12-21T20:52:49.375637"
     },
     {
       "id": 1189854,
       "title": "全球供应链管培生（广州）-采购管理-2027届",
       "company": "SHEIN",
       "brand": "希音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GaMzx1fMb1z3xXUOa3fFvEL.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4061,7 +4458,7 @@
       ],
       "posted_at": "2026-12-01T03:38:30",
       "first_seen_at": "2026-12-03T18:25:38.306799",
-      "last_seen_at": "2026-12-20T21:25:26.614806"
+      "last_seen_at": "2026-12-21T20:07:01.094210"
     },
     {
       "id": 1187192,
@@ -4122,7 +4519,7 @@
       ],
       "posted_at": "2026-11-30T17:45:47",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-20T19:28:22.792065"
+      "last_seen_at": "2026-12-21T19:54:58.338691"
     },
     {
       "id": 1187196,
@@ -4183,142 +4580,14 @@
       ],
       "posted_at": "2026-11-30T17:45:39",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-20T19:28:22.792065"
-    },
-    {
-      "id": 1183485,
-      "title": "汽车绿色供应链工程师(J14533)",
-      "company": "北京汽车集团有限公司",
-      "brand": "北汽集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=ea4616b6-de82-470e-b6d1-6669f4e5656f",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "采购/贸易",
-      "subcategory": "采购",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "能源与动力工程",
-        "环境工程",
-        "供应链管理"
-      ],
-      "graduation_requirement": "本科及以上学历，2027届毕业生优先；环境工程、能源与动力、低碳经济、供应链管理、材料工程、汽车工程等相关专业。",
-      "major_requirement": "环境工程、能源与动力、低碳经济、供应链管理、材料工程、汽车工程等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "双碳、绿色供应链、碳足迹、环保合规等领域的基础知识",
-        "国家双碳政策及汽车行业绿色发展趋势",
-        "数据分析与文字表达能力",
-        "国内外双碳、绿色供应链相关政策标准的跟踪研读"
-      ],
-      "posted_at": "2026-11-30T11:45:41",
-      "first_seen_at": "2026-11-30T22:24:28.059571",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
-    },
-    {
-      "id": 1217013,
-      "title": "汽车绿色供应链工程师(J14533)",
-      "company": "北京汽车研究总院有限公司",
-      "brand": "北汽集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1OBJJf2G49sC1qaBGGxvnWN.svg",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229341761326026743",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "采购/贸易",
-      "subcategory": "采购",
-      "category_l3": "采购经理/主管",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "能源与动力工程",
-        "环境工程",
-        "供应链管理"
-      ],
-      "graduation_requirement": "同时写「2027届毕业生优先」——注意这条不是硬门槛。",
-      "major_requirement": "环境工程、能源与动力、低碳经济、供应链管理、材料工程、汽车工程等相关专业。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "经验不限",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "双碳",
-        "绿色供应链",
-        "碳足迹",
-        "环保合规",
-        "国家双碳政策",
-        "汽车行业绿色发展趋势",
-        "数据分析与文字表达能力",
-        "碳足迹核算",
-        "台账管理",
-        "报告编制",
-        "资质申报材料撰写"
-      ],
-      "posted_at": "2026-11-30T03:14:08",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T19:54:58.338691"
     },
     {
       "id": 1177414,
       "title": "物资采购岗（柳州运力）",
       "company": "中国重汽集团柳州运力专用汽车有限公司",
       "brand": "中国重汽集团柳州运力专用汽车",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2t6VL214gJ2u3VtM2q3m8o1d.png",
       "company_tags": [
         "listed"
       ],
@@ -4365,7 +4634,7 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-20T19:07:18.355047"
+      "last_seen_at": "2026-12-21T19:46:40.826524"
     },
     {
       "id": 1180708,
@@ -4426,7 +4695,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1175726,
@@ -4494,7 +4763,7 @@
       ],
       "posted_at": "2026-11-26T09:44:48.516000",
       "first_seen_at": "2026-11-26T21:27:29.113822",
-      "last_seen_at": "2026-12-20T19:13:23.686881"
+      "last_seen_at": "2026-12-21T19:15:31.833997"
     },
     {
       "id": 1175237,
@@ -4545,7 +4814,7 @@
       ],
       "posted_at": "2026-11-26T08:07:13.401000",
       "first_seen_at": "2026-11-26T20:33:56.576503",
-      "last_seen_at": "2026-12-20T19:23:28.822119"
+      "last_seen_at": "2026-12-21T19:25:53.788759"
     },
     {
       "id": 1175232,
@@ -4596,7 +4865,7 @@
       ],
       "posted_at": "2026-11-26T08:07:13.401000",
       "first_seen_at": "2026-11-26T20:32:15.894867",
-      "last_seen_at": "2026-12-20T19:22:19.755437"
+      "last_seen_at": "2026-12-21T19:25:02.393385"
     },
     {
       "id": 1175820,
@@ -4657,14 +4926,14 @@
       ],
       "posted_at": "2026-11-26T01:27:50.282000",
       "first_seen_at": "2026-11-26T21:36:21.296487",
-      "last_seen_at": "2026-12-20T19:07:30.710777"
+      "last_seen_at": "2026-12-21T19:09:19.495691"
     },
     {
       "id": 1175370,
       "title": "采购管理岗（2701）",
       "company": "青岛远洋船员职业学院",
       "brand": "青岛远洋船员职业学院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -4749,7 +5018,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:40:14.612014",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1173841,
@@ -4814,7 +5083,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1170299,
@@ -4866,14 +5135,14 @@
       ],
       "posted_at": "2026-11-25T15:25:43",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1170470,
       "title": "采购计划",
       "company": "中信重工机械股份有限公司",
       "brand": "中信重工机械",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lPTsZaEMdn4dX1JI3UZ47m.png",
       "company_tags": [
         "soe",
         "listed"
@@ -4926,7 +5195,7 @@
       ],
       "posted_at": "2026-11-25T14:41:46",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1171376,
@@ -4986,7 +5255,7 @@
       ],
       "posted_at": "2026-11-25T14:31:00",
       "first_seen_at": "2026-11-25T19:37:22.906413",
-      "last_seen_at": "2026-12-20T20:31:14.609016"
+      "last_seen_at": "2026-12-21T21:06:22.679955"
     },
     {
       "id": 1172166,
@@ -5044,7 +5313,7 @@
       ],
       "posted_at": "2026-11-25T11:11:11",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1172159,
@@ -5107,7 +5376,7 @@
       ],
       "posted_at": "2026-11-25T11:11:11",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1173039,
@@ -5153,7 +5422,7 @@
       ],
       "posted_at": "2026-11-25T10:22:11",
       "first_seen_at": "2026-11-25T21:40:35.734262",
-      "last_seen_at": "2026-12-20T20:40:13.324228"
+      "last_seen_at": "2026-12-21T19:47:54.370771"
     },
     {
       "id": 1169808,
@@ -5208,7 +5477,7 @@
       "skills": [],
       "posted_at": "2026-11-24T21:05:50",
       "first_seen_at": "2026-11-24T23:17:36.584390",
-      "last_seen_at": "2026-12-20T22:31:35.672230"
+      "last_seen_at": "2026-12-21T22:33:38.216591"
     },
     {
       "id": 1167562,
@@ -5264,7 +5533,7 @@
       ],
       "posted_at": "2026-11-24T16:24:00",
       "first_seen_at": "2026-11-24T19:14:03.447446",
-      "last_seen_at": "2026-12-20T19:02:20.400808"
+      "last_seen_at": "2026-12-21T19:02:41.335968"
     },
     {
       "id": 1169662,
@@ -5308,7 +5577,7 @@
       ],
       "posted_at": "2026-11-24T09:30:41",
       "first_seen_at": "2026-11-24T22:50:43.936247",
-      "last_seen_at": "2026-12-20T22:20:38.669256"
+      "last_seen_at": "2026-12-21T22:22:50.627090"
     },
     {
       "id": 1169709,
@@ -5358,7 +5627,7 @@
       "skills": [],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T23:04:02.173459",
-      "last_seen_at": "2026-12-20T19:14:17.805164"
+      "last_seen_at": "2026-12-21T19:14:24.609858"
     },
     {
       "id": 1168544,
@@ -5407,7 +5676,7 @@
       "skills": [],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T20:29:09.724405",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1166848,
@@ -5466,7 +5735,7 @@
       ],
       "posted_at": "2026-11-23T13:38:28",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1166402,
@@ -5531,7 +5800,7 @@
       ],
       "posted_at": "2026-11-23T09:48:56",
       "first_seen_at": "2026-11-23T23:12:57.321741",
-      "last_seen_at": "2026-12-20T21:50:42.783900"
+      "last_seen_at": "2026-12-21T21:58:07.428028"
     },
     {
       "id": 1165444,
@@ -5589,7 +5858,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T21:12:22.014997",
-      "last_seen_at": "2026-12-20T19:08:13.057928"
+      "last_seen_at": "2026-12-21T19:06:57.616740"
     },
     {
       "id": 1162710,
@@ -5636,7 +5905,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162708,
@@ -5683,7 +5952,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162651,
@@ -5730,7 +5999,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162626,
@@ -5782,7 +6051,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     }
   ]
 }
