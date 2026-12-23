@@ -1,8 +1,8 @@
 # 2027 采购贸易校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的采购贸易方向的校招岗位（含采购与进出口贸易岗位），兼顾 2026 届春招补录与 2027 届校招，共 **107** 个，每天自动更新。
+最近 30 天企业官网新发布的采购贸易方向的校招岗位（含采购与进出口贸易岗位），兼顾 2026 届春招补录与 2027 届校招，共 **102** 个，每天自动更新。
 
-最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>107</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&category=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93&from=github&intent=%E9%87%87%E8%B4%AD%E8%B4%B8%E6%98%93%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_procurement-trade_campus">锦鲤求职 · 采购贸易校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>102</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&category=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93&from=github&intent=%E9%87%87%E8%B4%AD%E8%B4%B8%E6%98%93%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_procurement-trade_campus">锦鲤求职 · 采购贸易校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&category=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93&from=github&intent=%E9%87%87%E8%B4%AD%E8%B4%B8%E6%98%93%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_procurement-trade_campus">
@@ -30,13 +30,19 @@
 
 ## 目录
 
-- [采购](#采购)（95）
-- [进出口贸易](#进出口贸易)（12）
+- [采购](#采购)（91）
+- [进出口贸易](#进出口贸易)（11）
 
 ## 采购
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **宝武镁业科技** | **[采购专员](https://jinliqiuzhi.com/jobs/1219835.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 忻州 | 2026-12-22 | — |
+| **无锡市格林电工装备** | **[供应链助理](https://jinliqiuzhi.com/jobs/1220618.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 无锡 | 2026-12-22 | — |
+| **中化学数科电子商务科技** | **[工程招标岗(001693)](https://jinliqiuzhi.com/jobs/1219982.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 北京 | 2026-12-22 | — |
+| ↳ | **[工程招标岗(001693)](https://jinliqiuzhi.com/jobs/1219981.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 北京 | 2026-12-22 | — |
+| ↳ | **[工程招标岗(001693)](https://jinliqiuzhi.com/jobs/1219669.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 北京 | 2026-12-22 | — |
+| ↳ | **[工程招标岗(001693)](https://jinliqiuzhi.com/jobs/1219668.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 北京 | 2026-12-22 | — |
 | **澳柯玛** | **[采购工程师(J10621)](https://jinliqiuzhi.com/jobs/1218007.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 青岛 | 2026-12-21 | — |
 | **中色矿用助剂化工** | **[物资物流部-物资采购](https://jinliqiuzhi.com/jobs/1217607.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 铁岭 | 2026-12-21 | — |
 | ↳ | **[物资物流部-物资采购](https://jinliqiuzhi.com/jobs/1217502.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 铁岭 | 2026-12-21 | — |
@@ -59,9 +65,7 @@
 | **贵州高峰石油机械** | **[采购管理员](https://jinliqiuzhi.com/jobs/1212895.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 贵阳 | 2026-12-16 | — |
 | **西安西电高压开关** | **[战略采购工程师](https://jinliqiuzhi.com/jobs/1212313.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 西安 | 2026-12-16 | — |
 | **哈尔滨威尔焊接** | **[采购专员](https://jinliqiuzhi.com/jobs/1211499.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 哈尔滨 | 2026-12-16 | — |
-| **中化学数智科技** | **[工程招标岗(001693)](https://jinliqiuzhi.com/jobs/1211380.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 北京 | 2026-12-16 | — |
-| **哈尔滨威尔焊接** | **[采购专员](https://jinliqiuzhi.com/jobs/1211205.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 哈尔滨 | 2026-12-16 | — |
-| **中化学数智科技** | **[工程招标岗(001693)](https://jinliqiuzhi.com/jobs/1211192.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 北京 | 2026-12-16 | — |
+| ↳ | **[采购专员](https://jinliqiuzhi.com/jobs/1211205.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 哈尔滨 | 2026-12-16 | — |
 | **北京天海工业** | **[外购件工程师](https://jinliqiuzhi.com/jobs/1210303.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 北京 | 2026-12-16 | — |
 | **宜宾人才发展集团** | **[校招-宜宾普什联动科技有限公司-采购管理A000II](https://jinliqiuzhi.com/jobs/1209278.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 宜宾 | 2026-12-15 | — |
 | **国药控股文德医药南京** | **[采购员](https://jinliqiuzhi.com/jobs/1206819.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 南京 | 2026-12-14 | — |
@@ -112,8 +116,6 @@
 | **中国重汽集团柳州运力专用汽车** | **[物资采购岗（柳州运力）](https://jinliqiuzhi.com/jobs/1177414.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 柳州 | 2026-11-27 | — |
 | **牧原食品** | **[采购工程师](https://jinliqiuzhi.com/jobs/1180708.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 郑州 | 2026-11-27 | — |
 | **极兔速递** | **[【集团】采购管培生（小语种）](https://jinliqiuzhi.com/jobs/1175726.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 上海 | 2026-11-26 | — |
-| **蔚来** | **[校招-产品采购 - 车机软件](https://jinliqiuzhi.com/jobs/1175237.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 上海 | 2026-11-26 | — |
-| ↳ | **[校招-产品采购 - 车机软件](https://jinliqiuzhi.com/jobs/1175232.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 上海 | 2026-11-26 | — |
 | **永卓控股** | **[【2027 届校招】采购履行专员](https://jinliqiuzhi.com/jobs/1175820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 苏州 | 2026-11-26 | — |
 | **青岛远洋船员职业学院** | **[采购管理岗（2701）](https://jinliqiuzhi.com/jobs/1175370.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 青岛 | 2026-11-26 | — |
 | **五矿新能源材料** | **[经营管培生](https://jinliqiuzhi.com/jobs/1173841.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 长沙 | 2026-11-26 | — |
@@ -126,12 +128,6 @@
 | **天加环境** | **[销服管培生（服务订单运营方向）（2027届校园招聘）(J12510)](https://jinliqiuzhi.com/jobs/1169662.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | — | 2026-11-24 | — |
 | **杰克缝纫机** | **[供应链工程师-校招(J10865)](https://jinliqiuzhi.com/jobs/1169709.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 台州 | 2026-11-24 | — |
 | **苏州江南航天机电工业** | **[采购工程师](https://jinliqiuzhi.com/jobs/1168544.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 苏州 | 2026-11-24 | — |
-| **钢研昊普创新中心** | **[采购工程师-钢研昊普(J11361)](https://jinliqiuzhi.com/jobs/1166848.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 苏州 | 2026-11-23 | — |
-| **华润现代服务** | **[华润守正—招采服务岗（应届生）](https://jinliqiuzhi.com/jobs/1165444.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 深圳 | 2026-11-23 | — |
-| **江西辉煌铝业** | **[采购管理](https://jinliqiuzhi.com/jobs/1162710.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 南昌 | 2026-11-23 | — |
-| **江药集团** | **[采购专员](https://jinliqiuzhi.com/jobs/1162708.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 南昌 | 2026-11-23 | — |
-| **江西鼎乐科技** | **[采购员/采购专员](https://jinliqiuzhi.com/jobs/1162651.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 南昌 | 2026-11-23 | — |
-| **江西九州通药业** | **[采购储备](https://jinliqiuzhi.com/jobs/1162626.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E9%87%87%E8%B4%AD)** | 南昌 | 2026-11-23 | — |
 
 ## 进出口贸易
 
@@ -148,7 +144,6 @@
 | **中国牧工商集团** | **[出口业务岗](https://jinliqiuzhi.com/jobs/1184508.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%B8%E6%98%93)** | 北京 | 2026-12-02 | — |
 | **杭州锦江集团** | **[未来星计划管培生（贸易方向）](https://jinliqiuzhi.com/jobs/1173039.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%B8%E6%98%93)** | — | 2026-11-25 | — |
 | **王老吉饮料集团** | **[【27校招】管培生-国际化](https://jinliqiuzhi.com/jobs/1169808.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%B8%E6%98%93)** | 广州 | 2026-11-25 | — |
-| **鑫荣懋** | **[进出口商务](https://jinliqiuzhi.com/jobs/1166402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_procurement-trade_campus&utm_content=%E8%BF%9B%E5%87%BA%E5%8F%A3%E8%B4%B8%E6%98%93)** | 深圳、广州、上海 | 2026-11-23 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
